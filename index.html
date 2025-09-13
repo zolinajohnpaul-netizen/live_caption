@@ -1,0 +1,9 @@
+class MainActivity : AppCompatActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        val webView = WebView(this)
+        webView.settings.javaScriptEnabled = true
+        webView.loadUrl("file:///android_asset/live-captions.html")
+        setContentView(webView)
+    }
+}
